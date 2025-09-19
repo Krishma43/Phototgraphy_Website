@@ -1,0 +1,50 @@
+body {
+  font-family: 'Andika', sans-serif;
+   background-color: lavender;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.login-box {
+  background-color:linen;
+  padding: 3rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  width: 320px;
+}
+h2 {
+  text-align: center;
+  color: black;
+  margin-bottom: 1rem;
+  margin-top: -20px;
+}
+input {
+  width: 100%;
+  padding: 0.6rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-family: 'Andika', sans-serif;
+}
+button {
+  width: 106%;
+  padding: 0.8rem;
+  background-color:green;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover {
+  background-color:lightgreen;
+}
+.error-msg {
+  color: red;
+  text-align: center;
+  margin-bottom: 0.8rem;
+}
+
+

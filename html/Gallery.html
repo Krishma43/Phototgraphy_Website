@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Boundless Moments</title>
+  <link rel="stylesheet" href="../css/gallery.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/footer.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Andika:ital,wght@0,400;0,700;1,400;1,
+    700&family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Bellota:ital,wght@0,300;0,400;0,
+    700;1,300;1,400;1,700&family=Dosis:wght@200..800&family=Playwrite+AU+QLD:wght@100..400&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+   <nav class="navbar">
+        <div class="logo">
+            <img src="../images/logo.png" alt="Logo" class="logo-img">
+            <span>Boundless Moments</span>
+        </div>
+       <ul>
+            <li><a href="homepage.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="Gallery.html">Gallery</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="experience.html">Experience & Skills</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+  </header>
+  <section class="gallery-section">
+    <h1>Moments in Frame</h1>
+    <p class="subtitle">Real moments. Real emotion. Timeless keepsakes.</p>
+    <div class="controls">
+      <select id="filterSelect">
+        <option value="all">All</option>
+        <option value="wedding">Wedding</option>
+        <option value="birthday">Birthday</option>
+        <option value="wildlife">Dogs</option>
+      </select>
+      <select id="sortSelect">
+        <option value="newest">Newest First</option>
+        <option value="oldest">Oldest First</option>
+      </select>
+    </div>
+    <div class="gallery-grid" id="galleryGrid">
+  <img src="../images/wedding1.jpg" alt="Photo 1" data-category="wedding" data-date="2025-08-01">
+  <img src="../images/party1.jpg" alt="Photo 2" data-category="birthday" data-date="2025-07-20">
+  <img src="../images/nature1.jpg" alt="Photo 3" data-category="wildlife" data-date="2025-06-05">
+  
+  <img src="../images/wedding2.jpg" alt="Photo 4" data-category="wedding" data-date="2025-07-01">
+  <img src="../images/party2.jpg" alt="Photo 5" data-category="birthday" data-date="2025-05-12">
+  <img src="../images/nature2.jpg" alt="Photo 6" data-category="wildlife" data-date="2025-04-18">
+  
+  <img src="../images/wedding3.jpg" alt="Photo 7" data-category="wedding" data-date="2025-08-03">
+  <img src="../images/party3.jpg" alt="Photo 8" data-category="birthday" data-date="2025-06-15">
+  <img src="../images/nature3.jpg" alt="Photo 9" data-category="wildlife" data-date="2025-03-30">
+  
+  <img src="../images/wedding4.jpg" alt="Photo 10" data-category="wedding" data-date="2025-07-25">
+  <img src="../images/party4.jpg" alt="Photo 11" data-category="birthday" data-date="2025-05-05">
+  <img src="../images/nature4.jpg" alt="Photo 13" data-category="wildlife" data-date="2025-04-10">
+</div>
+
+
+  </section>
+  <footer class="footer">
+        <p>&copy; 2025 Boundless Moments. All rights reserved. | Designed with ❤️ for capturing memories</p>
+    </footer>
+   <script src="../js/contact.js"></script>
+   <script src="../js/gallery.js"></script>
+</body>
+
+</html>

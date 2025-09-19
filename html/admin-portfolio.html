@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="../css/admin.css" />
+  <link rel="stylesheet" href="../css/admin-portfolio.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Andika:ital,wght@0,400;0,
+          700;1,400;1,700&family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,
+          700&family=Bellota:ital,wght@0,300;0,400;0,700;1,300;1,400;1,
+          700&family=Dosis:wght@200..800&family=Playwrite+AU+QLD:wght@100..
+          400&display=swap"
+    rel="stylesheet">
+</head>
+<body>
+  <div class="admin-container">
+    <aside class="sidebar">
+      <h2>Admin Panel</h2>
+      <ul>
+        <li><a href="admin-dashboard.html">Dashboard</a></li>
+        <li><a href="admin-contact.html" id="contactLink">Contact Form Submission</a></li>
+        <li><a href="admin-portfolio.html">Portfolio Entries</a></li>
+        <li><a href="admin-login.html">Log Out</a></li>
+      </ul>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <div class="admin-info">
+          <span id="adminTopEmail"></span>
+        </div>
+      </header>
+      <section class="content-area">
+        <h1>Portfolio Entries</h1>
+        <div class="admin-portfolio-form">
+          <h2>Add New Portfolio Item</h2>
+          <form id="addPortfolioForm">
+            <label for="title">Title:</label>
+            <input type="text" id="title" required />
+            <label for="description" class="description">Description:</label>
+            <textarea id="description" required></textarea>
+            <label for="imageFile">Image</label>
+            <input type="file" id="image" name="image" accept="image/jpeg" placeholder="" required />
+            <button type="submit">Add Portfolio Item</button>
+          </form>
+          <div id="portfolioMessage"></div>
+        </div>
+        <table id="portfolioTable" class="contact-table">
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Description</th>
+              <th>Image</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+          </tbody>
+        </table>
+      </section>
+    </main>
+    <script src="../js/admin-contact.js"></script>
+    <script src="../js/admin-portfolio.js"></script>
+</body>
+</html>
